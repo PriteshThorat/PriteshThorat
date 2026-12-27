@@ -1,45 +1,8 @@
 {
   "username": "PriteshThorat",
-  "generated_at": "2026-12-26T13:14:25Z",
-  "total_contributions": 953,
+  "generated_at": "2026-12-27T13:26:26Z",
+  "total_contributions": 947,
   "weeks": [
-    [
-      {
-        "date": "2025-12-21",
-        "level": 1,
-        "count": 4
-      },
-      {
-        "date": "2025-12-22",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-23",
-        "level": 1,
-        "count": 1
-      },
-      {
-        "date": "2025-12-24",
-        "level": 1,
-        "count": 1
-      },
-      {
-        "date": "2025-12-25",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-26",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-27",
-        "level": 1,
-        "count": 1
-      }
-    ],
     [
       {
         "date": "2025-12-28",
@@ -1960,9 +1923,22 @@
       },
       {
         "date": "2026-12-26",
+        "level": 1,
+        "count": 1
+      }
+    ],
+    [
+      {
+        "date": "2026-12-27",
         "level": 0,
         "count": 0
-      }
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   ]
 }
